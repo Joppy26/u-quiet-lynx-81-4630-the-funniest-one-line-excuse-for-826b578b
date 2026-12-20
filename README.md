@@ -8,13 +8,13 @@ Entry for the make.fun bounty: https://make.fun/bounty/u-quiet-lynx-81-4630-the-
 
 ## The line
 
-> Sorry, I remembered at 3 a.m., wrote it on my hand so I wouldn't forget, then washed my hands like a responsible adult and watched the whole plan go down the drain.
+> Sorry, I remembered at 3 a.m., wrote it on my hand in pen so I wouldn't forget, then washed my hands like a responsible adult and watched your birthday go down the drain.
 
-164 characters, one line, safely under the 200-character gate.
+170 characters, one line, safely under the 200-character gate.
 
 ## Approach
 
-Several candidates were drafted (celebrating entirely in my head, arguing with a bakery about a cake never ordered, obeying a "don't tell her" group chat for 24 hours, hiding the date in a calendar never opened). The hand-written reminder won: it is specific, sounds like something a real person would confess, and the twist is self-inflicted. It was then revised once, trading a flat ending ("lost all evidence") for a visual one (the whole plan going down the drain) and adding the apologetic opener an actual excuse would start with. No stock excuses: no dead phone, no calendar glitch, no dog.
+Several candidates were drafted (celebrating entirely in my head, arguing with a bakery about a cake never ordered, obeying a "don't tell her" group chat for 24 hours, hiding the date in a calendar never opened). The hand-written reminder won: it is specific, sounds like something a real person would confess, and the twist is self-inflicted. It was then revised, trading a flat ending ("lost all evidence") for a visual one (your birthday going down the drain), adding the apologetic opener an actual excuse would start with, and specifying pen on skin: a reminder that feels permanent right up until soap. No stock excuses: no dead phone, no calendar glitch, no dog.
 
 ## Run
 

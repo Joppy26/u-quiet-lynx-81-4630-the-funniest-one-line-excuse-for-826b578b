@@ -10,16 +10,24 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Sorry, I remembered at 3 a.m., wrote it on my hand so I wouldn't forget, "
-    "then washed my hands like a responsible adult and watched the whole plan "
-    "go down the drain."
+    "Sorry, I remembered at 3 a.m., wrote it on my hand in pen so I wouldn't "
+    "forget, then washed my hands like a responsible adult and watched your "
+    "birthday go down the drain."
 )
 
 
+def validate(line: str) -> None:
+    """Enforce the competition contract: one line, at most 200 characters
+    including the trailing newline written to entry.txt."""
+    assert line.strip(), "entry must not be empty"
+    assert line == line.strip(), "entry must not have surrounding whitespace"
+    assert "\n" not in line and "\r" not in line, "entry must be one line"
+    assert "  " not in line, "entry must not contain double spaces"
+    assert len(line) + 1 <= 200, "entry plus newline must fit in 200 characters"
+
+
 def main() -> None:
-    assert LINE.strip(), "entry must not be empty"
-    assert "\n" not in LINE and "\r" not in LINE, "entry must be one line"
-    assert len(LINE) + 1 <= 200, "entry plus newline must fit in 200 characters"
+    validate(LINE)
 
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
